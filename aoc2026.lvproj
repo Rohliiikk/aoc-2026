@@ -27,7 +27,10 @@
 			<Item Name="day4_subvi_v2.vi" Type="VI" URL="../solutions/day04/day4_subvi_v2.vi"/>
 			<Item Name="day4print.vi" Type="VI" URL="../solutions/day04/day4print.vi"/>
 		</Item>
-		<Item Name="day5" Type="Folder"/>
+		<Item Name="day5" Type="Folder">
+			<Item Name="day5.vi" Type="VI" URL="../solutions/day05/day5.vi"/>
+			<Item Name="tlacitkator.vi" Type="VI" URL="../solutions/day05/tlacitkator.vi"/>
+		</Item>
 		<Item Name="day6" Type="Folder"/>
 		<Item Name="day7" Type="Folder"/>
 		<Item Name="day8" Type="Folder"/>
@@ -35,6 +38,8 @@
 		<Item Name="day10" Type="Folder"/>
 		<Item Name="day11" Type="Folder"/>
 		<Item Name="day12" Type="Folder"/>
+		<Item Name="day5_subvi.vi" Type="VI" URL="../solutions/day05/day5_subvi.vi"/>
+		<Item Name="day5_subvii.vi" Type="VI" URL="../solutions/day05/day5_subvii.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>

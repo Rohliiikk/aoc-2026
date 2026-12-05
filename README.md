@@ -25,3 +25,9 @@
 
 [![Day 4](solutions/day04/day4.png)](solutions/day04/)
 </details>
+
+<details>
+<summary>Day 4</summary>
+
+[![Day 4](solutions/day05/day5.png)](solutions/day05/)
+</details>
