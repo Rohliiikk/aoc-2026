@@ -5,63 +5,23 @@
 <details>
 <summary>Day 1</summary>
 
-[![Day 1](day01/day1.png)](day01/)
+[![Day 1](solutions/day01/day1.png)](solutions/day01/)
 </details>
 
 <details>
 <summary>Day 2</summary>
 
-[![Day 2](day02/day2.png)](day02/)
+[![Day 2](solutions/day02/day2.png)](solutions/day02/)
 </details>
 
 <details>
 <summary>Day 3</summary>
 
-[![Day 3](day03/day3.png)](day03/)
+[![Day 3](solutions/day03/day3.png)](solutions/day03/)
 </details>
 
 <details>
 <summary>Day 4</summary>
 
-[![Day 4](day04/day4.png)](day04/)
-</details>
-
-<details>
-<summary>Day 5</summary>
-
-</details>
-
-<details>
-<summary>Day 6</summary>
-
-</details>
-
-<details>
-<summary>Day 7</summary>
-
-</details>
-
-<details>
-<summary>Day 8</summary>
-
-</details>
-
-<details>
-<summary>Day 9</summary>
-
-</details>
-
-<details>
-<summary>Day 10</summary>
-
-</details>
-
-<details>
-<summary>Day 11</summary>
-
-</details>
-
-<details>
-<summary>Day 12</summary>
-
+[![Day 4](solutions/day04/day4.png)](solutions/day04/)
 </details>
