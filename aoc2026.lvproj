@@ -29,6 +29,7 @@
 		</Item>
 		<Item Name="day5" Type="Folder">
 			<Item Name="day5.vi" Type="VI" URL="../solutions/day05/day5.vi"/>
+			<Item Name="day5_print.vi" Type="VI" URL="../solutions/day05/day5_print.vi"/>
 			<Item Name="tlacitkator.vi" Type="VI" URL="../solutions/day05/tlacitkator.vi"/>
 		</Item>
 		<Item Name="day6" Type="Folder"/>
@@ -39,7 +40,6 @@
 		<Item Name="day11" Type="Folder"/>
 		<Item Name="day12" Type="Folder"/>
 		<Item Name="day5_subvi.vi" Type="VI" URL="../solutions/day05/day5_subvi.vi"/>
-		<Item Name="day5_subvii.vi" Type="VI" URL="../solutions/day05/day5_subvii.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
