@@ -27,7 +27,7 @@
 </details>
 
 <details>
-<summary>Day 4</summary>
+<summary>Day 5</summary>
 
 [![Day 4](solutions/day05/day5.png)](solutions/day05/)
 </details>
